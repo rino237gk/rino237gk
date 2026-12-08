@@ -1,42 +1,61 @@
-### Hi there, I'm Rino Nabiansyah 👋
+<div align="center">
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWVoZHFldjRzZm5xZGR2eXFseHFvN3RzNWk2cjExNnF6NWZkNW1maCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/M9gbBd9hDx804002x1/giphy.gif" width="300"/>
-</p>
+  <h1>Rino Nabiansyah</h1>
+  <p><strong>Fullstack Web Developer &bull; Information Systems & Data Science Student</strong></p>
 
-Saya seorang mahasiswa biasa! Saat ini saya sedang fokus berak.
+  <p>
+    <a href="https://linkedin.com/in/rino237gk" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://instagram.com/rinonabiansyah" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    <a href="https://wa.me/621111111111" target="_blank">
+      <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    </a>
+  </p>
+
+</div>
 
 ---
 
-### 🌱 Yang Sedang Saya Kerjakan
+### About
 
--   Kerjain PR Dari Guru
+Mahasiswa Sistem Informasi dan Sains Data di Universitas Terbuka dengan fokus pada pengembangan aplikasi web *fullstack*. Berpengalaman membangun sistem berbasis web modern mulai dari perancangan database, pengembangan API, hingga antarmuka pengguna yang responsif.
+
+- **Current Focus:** Pengembangan aplikasi web dengan Laravel dan ekosistem JavaScript modern.
+- **Interests:** Fullstack Development, Data Analysis, dan Arsitektur Sistem Web.
+- **Open For:** Kolaborasi proyek perangkat lunak dan diskusi teknis.
 
 ---
 
-### 🛠️ Keahlian Saya (Tech Stack)
+### Tech Stack
+
+| Kategori | Teknologi |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript (ES6+), React, Vue.js |
+| **Backend** | Node.js, Express.js, Laravel |
+| **Tools & DevOps** | Git, GitHub, VS Code |
+
+<br/>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,react,vue,git,github,vscode,laravel" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,nodejs,express,laravel,git,github,vscode" alt="Tech Stack Icons" />
 </p>
 
 ---
 
-### 📊 Statistik GitHub Saya
+### GitHub Metrics
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=rino237gk&show_icons=true&locale=id&theme=radical" alt="Statistik GitHub rino237gk" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rino237gk&layout=compact&locale=id&theme=radical" alt="Bahasa Teratas" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rino237gk&show_icons=true&locale=id&theme=radical&hide_border=true" height="165" alt="Statistik GitHub rino237gk" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rino237gk&layout=compact&locale=id&theme=radical&hide_border=true" height="165" alt="Bahasa Teratas" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=rino237gk&theme=radical&hide_border=true&locale=id" alt="GitHub Streak" />
+</div>
 
 ---
 
-### 📫 Hubungi Saya
-
-<p align="left">
-<a href="https://instagram.com/rinonabiansyah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="[USERNAME-INSTAGRAM-KAMU]" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/rino237gk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="[USERNAME-LINKEDIN-KAMU]" height="30" width="40" /></a>
-<a href="https://wa.me/621111111111" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="621123123123" height="30" width="40" /></a>
-</p>
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=rino237gk&label=Profile%20Views&color=fe428e&style=flat-square" alt="Profile Views" />
+</div>
