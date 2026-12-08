@@ -48,10 +48,10 @@ Mahasiswa Sistem Informasi dan Sains Data di Universitas Terbuka dengan fokus pa
 ### GitHub Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats-lake-six-29.vercel.app/api?username=rino237gk&show_icons=true&locale=id&theme=radical&hide_border=true" height="165" alt="Statistik GitHub rino237gk" />
-  <img src="https://github-readme-stats-lake-six-29.vercel.app/api/top-langs/?username=rino237gk&layout=compact&locale=id&theme=radical&hide_border=true" height="165" alt="Bahasa Teratas" />
+  <img src="https://github-readme-stats-lake-six-29.vercel.app/api?username=rino237gk&show_icons=true&count_private=true&locale=id&theme=radical&hide_border=true" width="49%" alt="Statistik GitHub rino237gk" />
+  <img src="https://github-readme-stats-lake-six-29.vercel.app/api/top-langs/?username=rino237gk&layout=compact&locale=id&theme=radical&hide_border=true" width="49%" alt="Bahasa Teratas" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=rino237gk&theme=radical&hide_border=true&locale=id" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=rino237gk&theme=radical&hide_border=true&locale=id" width="98.5%" alt="GitHub Streak" />
 </div>
 
 ---
